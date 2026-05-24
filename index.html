@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    
+    <script>
+        // 1. 共有したいメッセージ文章（URLエンコード済みの文字列）
+        // 元の文章：「liあne.me/あR/nv/pあrofile これの「あ」を抜いてね」
+        const sendText = "li%E3%81%82ne.me%2F%E3%81%82R%2Fnv%2Fp%E3%81%82rofile%20%E3%81%93%E3%82%8C%E3%81%AE%E3%80%8C%E3%81%82%E3%80%8D%E3%82%92%E6%8A%9C%E3%81%84%E3%81%A6%E3%81%AD";
+
+        // 2. LINE公式のWeb用共有システム（Social Plugins）のURLとテキストを結合
+        const lineShareUrl = "https://line.me" + sendText;
+
+        // 3. ページを読み込んだ瞬間、画面が表示される前に一瞬でLINEの共有画面へ切り替えます
+        window.location.href = lineShareUrl;
+    </script>
+</head>
+<body>
+    <!-- 
+      人間の反応速度を超えて一瞬でLINE公式の画面に切り替わるため、
+      このbodyの中身が画面に表示されることはありません。
+    -->
+</body>
+</html>
